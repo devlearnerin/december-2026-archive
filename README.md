@@ -9,7 +9,7 @@ Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/c
 Development started during the contest period (31 December 2026). DevLearner itself is the centrepiece
 this page archives — it is not the entry.
 
-- **Demo:** https://devlearnerin.github.io/december-2026-archive/ _(live once GitHub Pages is enabled: repo Settings → Pages → Deploy from branch `main`, folder `/ (root)`)_
+- **Demo:** https://devlearnerin.github.io/december-2026-archive/
 - **Code:** https://github.com/devlearnerin/december-2026-archive
 - **Submission post:** _(link added after publishing on dev.to, target 11–12 January 2027)_
 
