@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>December 2026 — the month a side project became real</title>
+<meta name="description" content="An interactive archive of December 2026: building DevLearner in 3–5 hours a week alongside a full-time job. Built, learned, shipped.">
+<meta property="og:title" content="December 2026 — the month a side project became real">
+<meta property="og:description" content="120+ PRs, 9 pages indexed, 25 stranger visitors, ~₹1,100 spent. The archive of a month built in the margins of a working week.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">DEV New Year Challenge · Build Your 2026 Archive</p>
+  <h1>December 2026 — the month a side project became real.</h1>
+  <p class="lede">I'm a working developer in Pune. Outside my full-time job I get about
+  <strong>3–5 hours a week</strong>. In December 2026, those hours shipped
+  <a href="https://devlearner.co.in/?utm_source=devto&amp;utm_medium=challenge&amp;utm_campaign=newyearchallenge">DevLearner</a> —
+  a personal roadmap tool for developers learning AI. This page is the archive of that month:
+  what I built, what I learned, and what actually shipped.</p>
+  <p class="cta-row">
+    <a class="cta" href="https://devlearner.co.in/?utm_source=devto&amp;utm_medium=challenge&amp;utm_campaign=newyearchallenge">See DevLearner</a>
+    <a class="cta ghost" href="#timeline">Browse the archive</a>
+  </p>
+</header>
+
+<section class="stats" aria-label="December 2026 in numbers">
+  <div class="stat"><span class="num" data-count="120" data-suffix="+">120+</span><span class="label">pull requests merged</span></div>
+  <div class="stat"><span class="num" data-count="9">9</span><span class="label">pages indexed by Google</span></div>
+  <div class="stat"><span class="num" data-count="25">25</span><span class="label">stranger visitors on 30 Dec</span></div>
+  <div class="stat"><span class="num" data-count="1100" data-prefix="~₹">~₹1,100</span><span class="label">total spend, mostly domains</span></div>
+  <div class="stat"><span class="num" data-count="8">8</span><span class="label">brand profiles created</span></div>
+  <div class="stat"><span class="num" data-count="1">1</span><span class="label">article published (dev.to + Hashnode)</span></div>
+</section>
+
+<main id="timeline">
+  <h2>The archive</h2>
+  <p class="hint">Filter by what kind of progress it was. Every card is a real December milestone.</p>
+  <div class="filters" role="group" aria-label="Filter timeline">
+    <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip" data-filter="built" aria-pressed="false">Built</button>
+    <button class="chip" data-filter="learned" aria-pressed="false">Learned</button>
+    <button class="chip" data-filter="shipped" aria-pressed="false">Shipped</button>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <ol class="cards" id="cards">
+    <li class="card" data-kind="built"><p class="meta"><time>Mid-Dec</time><span class="tag built">Built</span></p>
+      <h3>The roadmap engine</h3><p>Six questions — goal, experience, stack, comfort, weekly hours, depth — become a personal week-by-week route. Skills you already know are skipped, openly.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>Mid-Dec</time><span class="tag built">Built</span></p>
+      <h3>Today shows only today</h3><p>A dashboard with a today-only view, forgiving re-plan when a week is missed, and a weekly streak. No red overdue list, no guilt.</p></li>
+    <li class="card" data-kind="learned"><p class="meta"><time>December</time><span class="tag learned">Learned</span></p>
+      <h3>Plan maths is the product</h3><p>The moment weekly hours, skipped skills and finish dates disagree on different screens, trust is gone. Most bug-fixing time went into making every number agree.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>24 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>Domain live, first AWS account</h3><p>devlearner.co.in went live on GitHub Pages, and I opened my first AWS account — Free plan, budget alarm set before anything else.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>Late Dec</time><span class="tag built">Built</span></p>
+      <h3>Sync, deletion, privacy</h3><p>Local-first core sync with claim/merge on sign-in, self-service account deletion, and privacy/terms pages that match the real implementation.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>Late Dec</time><span class="tag built">Built</span></p>
+      <h3>Interview Prep + Indian creators</h3><p>Interview preparation routes and Hindi/Hinglish alternatives from Indian creators, because level and language decide whether a resource actually gets finished.</p></li>
+    <li class="card" data-kind="learned"><p class="meta"><time>December</time><span class="tag learned">Learned</span></p>
+      <h3>Retention beats coverage</h3><p>A smaller route people follow beats a complete map they abandon in week three. Today-only view and forgiving re-planning mattered more than feature count.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>27 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>Renamed to DevLearner</h3><p>New name, privacy/terms live, analytics and error tracking on. The product started looking like something a stranger could trust.</p></li>
+    <li class="card" data-kind="learned"><p class="meta"><time>December</time><span class="tag learned">Learned</span></p>
+      <h3>Curation is a quality job</h3><p>Current, level-appropriate, no duplicates wasting a learner's evening. If a resource is stale, the route loses its cause.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>28 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>Eight profiles, one article, indexed</h3><p>Brand profiles created everywhere as devlearnerin, first dev.to article published, Search Console verified — and the homepage indexed by Google the same day.</p></li>
+    <li class="card" data-kind="learned"><p class="meta"><time>December</time><span class="tag learned">Learned</span></p>
+      <h3>AWS from zero</h3><p>Free plan, $200 in credits earned, Amplify staging, budget alarm. Also learned: explain cost safety first, because the fear of a surprise charge is real.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>29 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>Hashnode cross-post, org reserved</h3><p>The article cross-posted to Hashnode with canonical back to dev.to, the devlearnerin GitHub organisation reserved, licence switched to all-rights-reserved.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>30 Dec</time><span class="tag built">Built</span></p>
+      <h3>Micro-checks, stuck button, proof card</h3><p>Per-phase micro-checks, an "I'm stuck — smaller step" button, and a shareable proof card. Retention features, not vanity features.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>30 Dec</time><span class="tag built">Built</span></p>
+      <h3>Landing demo + six SEO pages</h3><p>A 30-second difference demo on the landing page and six prerendered roadmap pages for freshers, frontend, backend, GenAI-at-work and interview prep.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>30 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>First strangers arrived</h3><p>25 unique visitors, two of them using the "I'm stuck" button — people I don't know, using the thing for exactly the moment it was built for. 9 pages indexed.</p></li>
+    <li class="card" data-kind="learned"><p class="meta"><time>31 Dec</time><span class="tag learned">Learned</span></p>
+      <h3>SEO reality checks</h3><p>Trailing-slash canonicals, indexing lag, and Google autocorrecting my site's name to something else. Brand signals take time; fix what's yours to fix.</p></li>
+    <li class="card" data-kind="shipped"><p class="meta"><time>31 Dec</time><span class="tag shipped">Shipped</span></p>
+      <h3>Instagram recovered, polls live, SEO PR</h3><p>Instagram account recovered with 2FA on and intro post live, X and LinkedIn polls posted, and a Phase 1 SEO PR merged — backend page retitled, trailing-slash URLs fixed.</p></li>
+    <li class="card" data-kind="built"><p class="meta"><time>December</time><span class="tag built">Built</span></p>
+      <h3>Weekly email, ready for January</h3><p>A Monday-morning weekly email with a working unsubscribe, first scheduled send 4 January. Small, honest, easy to leave.</p></li>
+  </ol>
+</main>
+
+<section class="letter" aria-labelledby="letter-heading">
+  <h2 id="letter-heading">A letter from 2026</h2>
+  <article class="letter-card">
+    <p>Dear 2027,</p>
+    <p>I am the December you almost didn't start. I had no launch spike to give you, no viral moment,
+    no audience waiting. What I had was 3–5 hours a week, a full-time job, and a frustration:
+    every AI roadmap I found was written for someone with unlimited evenings.</p>
+    <p>So I built the thing I wanted. 120+ small pull requests. A route that skips what you already
+    know, says honest hours out loud, and forgives a missed week instead of shaming you for it.
+    Nine pages indexed. Twenty-five strangers on the last-but-one day of the year, two of them
+    pressing "I'm stuck" — the button that exists because I have been stuck too.</p>
+    <p>It cost about ₹1,100, mostly two domains. Everything else was free tiers, trials, and
+    deciding one clear next step at a time.</p>
+    <p>Here is what I need from you: announce it properly in January, then earn week-two retention
+    before chasing features. Keep learning AI as user zero. Sit the AWS exams you sized for
+    3 hours a week. And when a week goes wrong — it will — re-plan quietly and continue.
+    That is the whole system. It worked in December. Don't trade it for a bigger plan
+    sized for someone else's calendar.</p>
+    <p>Your route, not everyone's roadmap.</p>
+    <p class="sign">— December 2026</p>
+  </article>
+  <p class="letter-note">This letter was pre-generated at build time with AI assistance from the archive
+  data on this page — deliberately not generated live in your browser, because an API key should
+  never be embedded in a public page. The prompt used is in the
+  <a href="https://github.com/devlearnerin/december-2026-archive">repository README</a>.</p>
+</section>
+
+<section class="next">
+  <h2>What 2027 holds</h2>
+  <ul>
+    <li><strong>19–22 January:</strong> DevLearner's public announcement, staggered across the places developers actually read.</li>
+    <li><strong>Retention first:</strong> week-two return matters more than sign-ups or features.</li>
+    <li><strong>March:</strong> AWS Certified Cloud Practitioner (CLF-C02), studied at 3 hours a week — a target window, honestly sized.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Built for the <a href="https://dev.to/challenges/new-year-2026-12-30">DEV New Year Challenge</a> ·
+  <a href="https://devlearner.co.in/?utm_source=devto&amp;utm_medium=challenge&amp;utm_campaign=newyearchallenge">DevLearner</a> ·
+  Your route, not everyone's roadmap.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
